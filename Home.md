@@ -12,7 +12,7 @@
 - Customize your different [spawn conditions](https://pixelmonmod.com/wiki/Better_Spawner/Spawn_Condition) to fit your goal.
 
 PixelSeasons adds in 3 spawn conditions: seasons, subSeasons and tropicalSeasons.
-You can populate seasons with any valid [Season](https://github.com/Glitchfiend/SereneSeasons/blob/SS-public/src/main/java/sereneseasons/api/season/Season.java#L9), subSeasons with a valid [SubSeason](https://github.com/Glitchfiend/SereneSeasons/blob/SS-public/src/main/java/sereneseasons/api/season/Season.java#L13-L24) and a valid [Tropical Season](https://github.com/Glitchfiend/SereneSeasons/blob/SS-public/src/main/java/sereneseasons/api/season/Season.java#L83-L88).
+You can populate seasons with any valid [Season](https://github.com/Glitchfiend/SereneSeasons/blob/SS-public/src/main/java/sereneseasons/api/season/Season.java#L9), subSeasons with a valid [SubSeason](https://github.com/Glitchfiend/SereneSeasons/blob/SS-public/src/main/java/sereneseasons/api/season/Season.java#L13-L24) and tropicalSeasons with a valid [Tropical Season](https://github.com/Glitchfiend/SereneSeasons/blob/SS-public/src/main/java/sereneseasons/api/season/Season.java#L83-L88).
 These options are case insensitive.
 
 Here is an example Entei that can only spawn between the early and mid Summer.
